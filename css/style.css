@@ -731,18 +731,6 @@ section { padding-block: 44px 40px; }
 .cta { display: none; }
 
 /* =========================================================
-   フッター
-   ========================================================= */
-.site-footer { background: var(--pale); padding: 32px 0 20px; }
-.footer-inner { display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center; }
-.footer-info img { margin-inline: auto; }
-.footer-info p { margin-top: 12px; font-size: var(--fs-note); line-height: 1.8; }
-.footer-info a { text-decoration: none; }
-.footer-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 20px; font-size: 15px; }
-.footer-nav a { display: inline-block; padding: 8px 0; text-decoration: none; }
-.copyright { margin-top: 16px; text-align: center; font-size: 13px; color: var(--sub); }
-
-/* =========================================================
    画面下の固定ボタン（スマホ・タブレット）
    ========================================================= */
 .fixed-cta {
@@ -1057,14 +1045,6 @@ section { padding-block: 44px 40px; }
     font-size: 18.67px;
   }
   .cta__note { margin-top: 24px; font-size: 18.67px; }
-
-  /* フッター */
-  .site-footer { padding: 40px 0 24px; }
-  .footer-inner { flex-direction: row; align-items: flex-start; justify-content: space-between; text-align: left; }
-  .footer-info img { margin-inline: 0; }
-  .footer-info p { margin-top: 16px; font-size: 14px; }
-  .footer-nav { gap: 0 32px; font-size: 15px; padding-top: 4px; }
-  .copyright { margin-top: 40px; }
 
   /* 固定ボタンはPCでは出さない */
   .fixed-cta { display: none; }
